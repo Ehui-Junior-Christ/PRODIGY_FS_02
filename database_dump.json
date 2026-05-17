@@ -1,0 +1,11 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "username": "admin",
+            "password": "$2b$10$aOQlFCGfXVyxR6XEKnkc0.4ab9iqkqyyhKWG0CJFhv.OfDsQy875W",
+            "role": "ADMIN"
+        }
+    ],
+    "employees": []
+}
